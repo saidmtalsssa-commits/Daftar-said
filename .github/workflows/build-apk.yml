@@ -16,14 +16,6 @@ jobs:
           distribution: "temurin"
           java-version: "21"
       - run: |
-          mkdir -p www
-          cat << 'EOF' > www/index.html
-          <!doctype html>
-          <html lang="ar" dir="rtl">
-          <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>دفتر السعيد</title></head>
-          <body style="font-family:sans-serif;text-align:center;padding:40px"><h1>دفتر السعيد</h1><p>النسخة الأولى قيد التحديث</p></body>
-          </html>
-          EOF
           npm init -y
           npm install @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6
           cat << 'EOF' > capacitor.config.json
